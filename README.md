@@ -1,19 +1,23 @@
 # Production-Level Equity/Crypto Markets Screening Infrastructure - Architectural Design
 
 ## Overview
-Core infrastructure of equity and crypto markets screening processes, developed in Matlab (2018-2020).
+Core infrastructure of equity and cryptocurrency markets screening processes, developed in Matlab (2018-2020).
+
+- **Scope**:
+	- advanced equity and cryptocurrency markets screening for discretionary swing/position trading (detection of opportunities as entry signals)
+    - covered equity markets:
+ 		- Asia: Australia (ASX), Singapore (SGX), Hong-Kong (HKEX)
+		- Europe/United-Kingdom: Belgium-France-Netherlands-Italy-Portugal (EURONEXT), Germany (XETRA), Spain (MSE), Switzerland (EBS), Norway (OSB), Sweden (NASDAQOMXNORDIC), United-Kingdom (LSE)
+		- North America: United States (NASDAQ, OTCBB, NYSE, AMEX), Canada (TSX, TSV)
+	- covered crypto exchanges: Binance, Bybit, Kraken, Bitfinex (flexible)
 - **Data Management**:
 	- zip files-based storage for end of day market data
 	- data quality checks - completeness, consistency, timely delivery
-	- multiple price data sources: 
+	- price data sources: 
 		- equities: eoddata, eodhistoricaldata, alphavantage, yahoo finance, google finance, etc...
-		- crypto: coinmarketcap, cryptocompare
-	- equity markets Asia: Australia (ASX), Singapore (SGX), Hong-Kong (HKEX)
-	- equity markets Europe/United-Kingdom: Belgium-France-Netherlands-Italy-Portugal (EURONEXT), Germany (XETRA), Spain (MSE), Switzerland (EBS), Norway (OSB), Sweden (NASDAQOMXNORDIC), United-Kingdom (LSE)
-	- equity markets North America: United States (NASDAQ, OTCBB, NYSE, AMEX), Canada (TSX, TSV)
-	- crypto exchanges: Binance, Bybit, Kraken, Bitfinex (flexible)
-	- fundamental and ownership data: eodhistoricaldata, wall street journal, etc... (including web data scraping)
-	- social network data/sentiment: x/twitter
+		- cryptocurrencies: coinmarketcap, cryptocompare
+	- fundamental and ownership data sources: eodhistoricaldata, wall street journal, etc... (including web data scraping)
+	- social network data source: x/twitter
 - **Market Screening Engine**:
 	- flexibility:
 		- parameters, strategies and components/features can be activated/controlled from an Excel table
@@ -283,4 +287,5 @@ Core infrastructure of equity and crypto markets screening processes, developed 
 
 
 Proprietary
+
 
