@@ -36,11 +36,11 @@ Core infrastructure of equity and crypto markets screening processes, developed 
 ├── README.md
 │
 ├── 0_main
-│   ├── main_operational_daily_v3.m					# main script for daily market screening
+│   ├── main_operational_daily_v3.m						# main script for daily market screening
 │   ├── main_operational_q_1_tickers.m					# update of tickers for public equities (quarterly)
-│   ├── main_operational_q_2_stock_prices.m			# update of historical stock prices in database (quarterly)
+│   ├── main_operational_q_2_stock_prices.m				# update of historical stock prices in database (quarterly)
 │   ├── main_operational_q_3_crypto_prices.m			# update of historical cryptocurrency prices in database (quarterly)
-│   ├── main_operational_q_4_earnings_cal.m			# update of earnings calendars (quarterly)
+│   ├── main_operational_q_4_earnings_cal.m				# update of earnings calendars (quarterly)
 │   ├── main_operational_q_5_ownership.m				# update of ownership data (outstanding shares, float; quarterly)
 │   ├── main_operational_q_6_surprises.m				# update of earnings per share data for backtesting (quarterly)
 │   ├── main_operational_q_7_fund_data.m				# update of fundamental data for backtesting (quarterly)
@@ -48,7 +48,7 @@ Core infrastructure of equity and crypto markets screening processes, developed 
 │   ├── main_operational_q_9_others.m					# other updates (quarterly)
 │   ├── main_operational_q_10_reporting.m		 		# specific reporting (quarterly/annually)
 │   ├── main_operational_find_sectorial_tickers.m	    # find list of all tickers related to a given sector (keywords)
-│   └── main_tests_simulations_v3.m					# backtest/simulations to ensure the detection of historical entries (multi-features charts with scoring)
+│   └── main_tests_simulations_v3.m						# backtest/simulations to ensure the detection of historical entries (multi-features charts with scoring)
 │
 ├── 1_database
 │   ├── 0_db_int_functions								# intermediary/support functions (description available in each file)
@@ -120,7 +120,7 @@ Core infrastructure of equity and crypto markets screening processes, developed 
 │   	 ├── db_eodhistdata_extend_v2.m
 │   	 ├── db_get_eodhistdata_bulk_data_v1.m
 │   	 └── get_eodhistdata_data.m
-│   ├── 2_db_google									# download earnings calendar data
+│   ├── 2_db_google										# download earnings calendar data
 │   	 └── db_google_create.m
 │   ├── 2_db_twitter									# search and capture stock related related comments/sentiment
 │   	 └── db_test_twitter_search.m
@@ -129,7 +129,7 @@ Core infrastructure of equity and crypto markets screening processes, developed 
 │   ├── 2_db_yahoo									    # download end of day historical data (equities)
 │   	 ├── db_yahoo_create.m
 │   	 └── getMarketDataViaYahoo.m
-│   ├── 3_db_checks									# data completeness and consistency checks
+│   ├── 3_db_checks										# data completeness and consistency checks
 │   	 ├── db_checks_completeness_earnings_calendar.m
 │   	 ├── db_checks_completeness_financials.m
 │   	 ├── db_checks_completeness_float.m
@@ -175,7 +175,7 @@ Core infrastructure of equity and crypto markets screening processes, developed 
 │   	 └── tests_manual_changes_DB.m
 │
 ├── 2_screeners
-│   ├── screener_init.m								# screener initialization
+│   ├── screener_init.m									# screener initialization
 │   ├── screeners_apply_all_v9.m						# main screening engine script
 │   ├── screeners_parameters_v7.m						# storage of parameter values for each strategy (activation of strategy components/features from Excel)
 │   │
@@ -183,11 +183,11 @@ Core infrastructure of equity and crypto markets screening processes, developed 
 │   ├── int_fct_align_in_time_v2.m						# ensures time alignment of score matrices across tickers (for displaying the evolution of the number of daily signals)
 │   ├── int_fct_disp_results_all_v2.m					# display a summary table of the number of detected signals across markets and strategy names during operations
 │   ├── int_fct_generate_summary_results.m				# allows to produce a summary_results_cell_array
-│   └── int_fct_short_mat_results.m					# select the rows/tickers of interest (with a signal) from the results matrix
+│   └── int_fct_short_mat_results.m						# select the rows/tickers of interest (with a signal) from the results matrix
 │
 ├── 3_operations
 │   ├── int_fct_oper_trading_v15.m						# script running operational process, called in main_operational_daily_v3.m
-│   ├── int_fct_import_screeners_activ_options_v2.m	# script importing strategy definitions/activated features for each strategy from an Excel file
+│   ├── int_fct_import_screeners_activ_options_v2.m		# script importing strategy definitions/activated features for each strategy from an Excel file
 │   ├── int_fct_disp_plots_operational_v13.m			# script generating custom charts (MTF prices and scores) to ensure operations, called in main_operational_daily_v3.m
 │   ├── int_fct_update_excel_file_v7.m					# script updating the oper. excel file (detailed daily signals at ticker level), called in  main_operational_daily_v3.m
 │   │
@@ -196,20 +196,20 @@ Core infrastructure of equity and crypto markets screening processes, developed 
 │   ├── int_fct_add_daily_time_series_to_struct.m		# import and adds daily time series to a structure (usable for cryptocurrencies)
 │   ├── int_fct_add_ID_time_series_to_struct_v2.m		# import and adds intraday time series to a structure (usable for cryptocurrencies)
 │   ├── int_fct_check_nb_application_instances.m		# aims at returning the number of open instances for a given application (e.g. Matlab)
-│   ├── int_fct_check_no_other_Matlab_session.m		# check no other Matlab session is open
-│   ├── int_fct_check_operational_data_v2.m			# display a warning for tickers with incomplete time series; generate the % of tickers up to date and with positive volume
+│   ├── int_fct_check_no_other_Matlab_session.m			# check no other Matlab session is open
+│   ├── int_fct_check_operational_data_v2.m				# display a warning for tickers with incomplete time series; generate the % of tickers up to date and with positive volume
 │   ├── int_fct_discard_covered_tickers.m				# discard tickers in follow up lists that are already in list on hold
 │   ├── int_fct_discard_out_of_scope_markets.m			# discard tickers belonging to out of scope markets (useful when a market has not been updated due to data provider issue)
 │   ├── int_fct_discard_out_of_scope_screeners.m		# discard tickers related to screeners which are out of scope
-│   ├── int_fct_discard_weak_news.m					# discard signals with a weak recent news or showing a price having already captured most of the news
+│   ├── int_fct_discard_weak_news.m						# discard signals with a weak recent news or showing a price having already captured most of the news
 │   ├── int_fct_disp_minimized_figs.m					# make all minimized windows/figures visible
-│   ├── int_fct_disp_news.m							# display and select days with a news release
+│   ├── int_fct_disp_news.m								# display and select days with a news release
 │   ├── int_fct_import_best_hist_tickers.m				# import best historical tickers/signals as reported in Excel template
 │   ├── int_fct_import_tickers_bests_v4.m				# import list of saved tickers expected to show high momentum
 │   ├── int_fct_import_tickers_crisis_v3.m				# import list of saved tickers expected to show cyclicity in price
 │   ├── int_fct_import_tickers_ext_lists_v3.m			# import list of manually listed and saved tickers
 │   ├── int_fct_import_tickers_follow_up_v4.m 			# import list of tickers related to opportunities in follow-up (watch list and characterization in Excel)
-│   ├── int_fct_import_tickers_on_hold_v3.m			# import list of tickers for which a position has been opened
+│   ├── int_fct_import_tickers_on_hold_v3.m				# import list of tickers for which a position has been opened
 │   ├── int_fct_import_tickers_TV_lists_v1.m			# import list of tickers saved in TradingView (watch lists)
 │   ├── int_fct_order_struct_comps.m					# orders the structure components based on the list of ordered tickers used as inputs
 │   ├── int_fct_prev_friday.m							# determine the date of the Friday preceding a current/given date
@@ -217,7 +217,7 @@ Core infrastructure of equity and crypto markets screening processes, developed 
 │   ├── int_fct_prev_monday.m						 	# determine the date of the Monday preceding a current/given date
 │   ├── int_fct_report_nb_ops_v3.m						# create a summary table with number of opportunities per screener and market category
 │   ├── int_fct_retrieve_dates_DB_updates_v2.m			# retrieve the dates related to the last DB updates
-│   ├── int_fct_retrieve_exch_rate_v3.m				# return the last foreign exchange currency rate for a given market (allows reporting and position sizing)
+│   ├── int_fct_retrieve_exch_rate_v3.m					# return the last foreign exchange currency rate for a given market (allows reporting and position sizing)
 │   ├── int_fct_retrieve_IB_orders.m					# retrieve the pending orders from Interactive Brokers TWS (API) and  convert structure into cell
 │   ├── int_fct_retrieve_scores.m						# add scores to ts_struct based on mat_scores; discard follow-up signals if their resolution doesn't suit
 │   ├── int_fct_sort_structs.m							# sort the signals stored in a structure by any score of interest
@@ -225,11 +225,11 @@ Core infrastructure of equity and crypto markets screening processes, developed 
 │
 ├── 4_simulations
 │   ├── int_fct_backtesting_v4.m						# script running a backtest/simulation process, called in main_tests_simulations_v3.m
-│   ├── int_fct_disp_plots_simulations_v5.m			# script generating custom charts (price and multiple features scoring), called in main_tests_simulations_v3.m
+│   ├── int_fct_disp_plots_simulations_v5.m				# script generating custom charts (price and multiple features scoring), called in main_tests_simulations_v3.m
 │   │
-│   ├── sim_predictability_v3.m						# creates a predictability feature usable during operations and adds predictability statistics to signals details
+│   ├── sim_predictability_v3.m							# creates a predictability feature usable during operations and adds predictability statistics to signals details
 │   ├── study_best_channels.m							# identify and analyze cyclic stocks
-│   ├── study_identify_small_caps_cryptos.m			# identify and analyze small cap cryptocurrencies for specific narratives
+│   ├── study_identify_small_caps_cryptos.m				# identify and analyze small cap cryptocurrencies for specific narratives
 │   ├── study_liquidity.m								# computes the expected minimal liquidity per day or minute (percentile based on daily data, converted to minute)
 │   └── study_volatility.m								# quantifying volatility/noise based on nonparametric or model-based/paramtric estimators
 │
@@ -238,17 +238,17 @@ Core infrastructure of equity and crypto markets screening processes, developed 
 │   ├── momentum										# set of momentum related features (including scoring)
 │   ├── momentum_advanced								# set of momentum related features (advanced, including scoring)
 │   ├── volatility										# set of volatility related features (including scoring)
-│   ├── volatility_advanced							# set of volatility related features (advanced, including scoring)
+│   ├── volatility_advanced								# set of volatility related features (advanced, including scoring)
 │   ├── liquidity										# set of liquidity related features (including scoring)
 │   ├── volume											# set of volume related features (including scoring)
-│   ├── volume_advanced								# set of volume related features (advanced, including scoring)
-│   ├── risk_reward									# risk reward assessment (including scoring)
+│   ├── volume_advanced									# set of volume related features (advanced, including scoring)
+│   ├── risk_reward										# risk reward assessment (including scoring)
 │   │
 │   ├── breakout_patterns								# breakout patterns features depending on chart patterns (including filters/scoring)
 │   ├── rebound_patterns								# rebound patterns features depending on chart patterns (including filters/scoring)
 │   ├── reversal_patterns								# reversal patterns features depending on chart patterns (including filters/scoring)
 │   ├── chart_patterns									# chart patterns features (including filters/scoring)
-│   ├── candle_patterns								# candle patterns features (including filters/scoring)
+│   ├── candle_patterns									# candle patterns features (including filters/scoring)
 │   │
 │   ├── coming/recent_news								# features detecting coming or recent news events
 │   ├── earnings_surprise								# feature detecting a recent surprise in earnings
@@ -259,10 +259,10 @@ Core infrastructure of equity and crypto markets screening processes, developed 
 ├── 6_development_tests
 │   ├── money_management.m								# tests around money management
 │   ├── parallel_computing.m							# development tests on parallel computing - integrated into operational processes
-│   └── financial_toolbox.m							# tests on functions contained in the financial toolbox
+│   └── financial_toolbox.m								# tests on functions contained in the financial toolbox
 │
 ├── 7_support_functions
-│   ├── data_management								# support functions related to data management
+│   ├── data_management									# support functions related to data management
 │   ├── charts											# support functions related to charts generation
 │   ├── parallel_computing								# support functions related to parallel computing
 │   ├── getCPUTemperature								# support function assessing the CPU temperature (operational risk management, given parallel computing)
@@ -280,5 +280,6 @@ Core infrastructure of equity and crypto markets screening processes, developed 
 **Usage 2: R&D and backtests/simulations (custom charts and historical features scoring)
 
 ## License
+
 
 Proprietary
