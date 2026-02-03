@@ -9,8 +9,8 @@ Core infrastructure of equity and crypto markets screening processes, developed 
 		- equities: eoddata, eodhistoricaldata, alphavantage, yahoo finance, google finance, etc...
 		- crypto: coinmarketcap, cryptocompare
 	- equity markets Asia: Australia (ASX), Singapore (SGX), Hong-Kong (HKEX)
-	- equity markets Europe/UK: BE-FR-NL-IT-PT (EURONEXT exchanges), DE (XETRA), Spain (MSE), Switzerland (EBS), Norway (OSB), Sweden (NASDAQOMXNORDIC), UK (LSE)
-	- equity markets North America: US (NASDAQ, OTCBB, NYSE, AMEX), Canada (TSX, TSV)
+	- equity markets Europe/United-Kingdom: Belgium-France-Netherlands-Italy-Portugal (EURONEXT), Germany (XETRA), Spain (MSE), Switzerland (EBS), Norway (OSB), Sweden (NASDAQOMXNORDIC), United-Kingdom (LSE)
+	- equity markets North America: United States (NASDAQ, OTCBB, NYSE, AMEX), Canada (TSX, TSV)
 	- crypto exchanges: Binance, Bybit, Kraken, Bitfinex (flexible)
 	- fundamental and ownership data: eodhistoricaldata, wall street journal, etc... (including web data scraping)
 	- social network data/sentiment: x/twitter
@@ -20,7 +20,7 @@ Core infrastructure of equity and crypto markets screening processes, developed 
 		- flexible structure (for a procedural approach)
 		- many configuration and operational options
 	- efficiency: parallel computing
-	- organized: a well structured architecture
+	- organization: a well structured architecture
 - **Backtesting Engine**:
 	- customized charts showing historical prices, entry signals, features scores
 - **Daily Operations**:
@@ -283,3 +283,4 @@ Core infrastructure of equity and crypto markets screening processes, developed 
 
 
 Proprietary
+
