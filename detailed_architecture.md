@@ -27,6 +27,7 @@ Core infrastructure of equity and cryptocurrency markets screening processes, de
 	- organization: a well structured architecture
 - **Backtesting Engine**:
 	- customized charts showing historical prices, entry signals, features scores
+    - detection of best listed opportunities automatically checked and reported in Excel (along with the conditions met/not met)
 - **Daily Operations**:
 	- market screening infrastructure set in production (daily operations)
 	- efficiency: parallel computing and scheduled tasks (including for monthly/quarterly maintenance operations)	
@@ -37,7 +38,7 @@ Core infrastructure of equity and cryptocurrency markets screening processes, de
 
 ## Structure
 ```
-├── README.md
+├── detailed_architexture.md
 │
 ├── 0_main
 │   ├── main_operational_daily_v3.m						# main script for daily market screening
@@ -287,5 +288,6 @@ Core infrastructure of equity and cryptocurrency markets screening processes, de
 
 
 Proprietary
+
 
 
