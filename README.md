@@ -1,7 +1,7 @@
-# Production-Level Equity/Crypto Markets Screening Infrastructure - Architectural Design
+# Production-Level Equity/Crypto Markets Screening Engine - Architectural Design
 
 ## Overview
-Core infrastructure of equity and cryptocurrency markets screening processes, developed in Matlab (2018-2020).
+Core architecture of equity and cryptocurrency markets screening processes, developed in Matlab (2018-2020).
 
 - **Scope**:
 	- advanced equity and cryptocurrency markets screening for discretionary swing/position trading (detection of opportunities as entry signals)
@@ -288,6 +288,7 @@ Core infrastructure of equity and cryptocurrency markets screening processes, de
 
 
 Proprietary
+
 
 
 
