@@ -1,7 +1,7 @@
-# Production-Level Equity/Crypto Markets Screening Engine - Architectural Design
+# Production-Level Equity/ETF/Crypto Markets Screening Engine - Architectural Design
 
 ## Overview
-Core architecture of equity and cryptocurrency markets screening processes, developed in Matlab (2018-2020).
+Core architecture of equity, ETF and cryptocurrency markets screening processes, developed in Matlab (2018-2020).
 
 - **Scope**:
 	- advanced equity and cryptocurrency markets screening for discretionary swing/position trading (detection of opportunities as entry signals)
@@ -9,6 +9,7 @@ Core architecture of equity and cryptocurrency markets screening processes, deve
  		- Asia: Australia (ASX), Singapore (SGX), Hong-Kong (HKEX)
 		- Europe/United-Kingdom: Belgium-France-Netherlands-Italy-Portugal (EURONEXT), Germany (XETRA), Spain (MSE), Switzerland (EBS), Norway (OSB), Sweden (NASDAQOMXNORDIC), United-Kingdom (LSE)
 		- North America: United States (NASDAQ, OTCBB, NYSE, AMEX), Canada (TSX, TSV)
+	- covered ETF market: AMEX
 	- covered crypto exchanges: Binance, Bybit, Kraken, Bitfinex (flexible)
 - **Data Management**:
 	- zip files-based storage for end of day market data
@@ -288,6 +289,7 @@ Core architecture of equity and cryptocurrency markets screening processes, deve
 
 
 Proprietary
+
 
 
 
