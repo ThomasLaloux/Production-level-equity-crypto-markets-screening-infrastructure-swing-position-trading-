@@ -1,4 +1,4 @@
-# Production-Level Equity/ETF/Crypto Markets Screening Engine - Architectural Design
+# Production-grade Equity/ETF/Crypto Markets Screening Engine - Architectural Design
 
 ## Overview
 Core architecture of equity, ETF and cryptocurrency markets screening processes, developed in Matlab (2018-2020).
@@ -289,6 +289,7 @@ Core architecture of equity, ETF and cryptocurrency markets screening processes,
 
 
 Proprietary
+
 
 
 
